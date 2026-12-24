@@ -18,7 +18,6 @@ pub fn run() {
                         }
                     }
                 });
-            }
             Ok(())
         })
         .run(tauri::generate_context!())
