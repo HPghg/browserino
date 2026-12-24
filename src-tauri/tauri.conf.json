@@ -1,0 +1,32 @@
+{
+  "productName": "Browserino",
+  "version": "1.1.0",
+  "identifier": "dev.workers.hp1234.browserino",
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Browserino",
+        "url": "https://browserino.hp1234.workers.dev",
+        "width": 1280,
+        "height": 800
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "createUpdaterArtifacts": true
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IENEMDE0NTc1MjMwNEI1MTcKUldRWHRRUWpkVVVCelV2OXljQlc3N3JRekgrSHN4V21TRjhwdU9PamtRcWI0UlgyYTUydFRabnYK",
+      "endpoints": [
+        "https://github.com"
+      ],
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  }
+}
