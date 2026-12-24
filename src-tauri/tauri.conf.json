@@ -2,7 +2,9 @@
   "productName": "Browserino",
   "version": "1.1.0",
   "identifier": "dev.workers.hp1234.browserino",
-  "app": {
+"app": {
+  "withGlobalTauri": true
+}
     "windows": [
       {
         "label": "main",
